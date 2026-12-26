@@ -1,4 +1,4 @@
-package ru.yandex.practicum.gym;
+package ru.yandex.practicum.gym.units;
 
 import java.util.Objects;
 
@@ -10,6 +10,8 @@ public class Coach {
     private String name;
     //отчество
     private String middleName;
+    // количество тренировок. Ради одного поля нет резона заводить отдельный класс
+    private int sessions;
 
     public Coach(String surname, String name, String middleName) {
         this.surname = surname;
@@ -30,15 +32,17 @@ public class Coach {
         return Objects.hash(surname, name, middleName);
     }
 
-    public String getSurname() {
-        return surname;
+    @Override
+    public String toString() {
+        return surname + " " + name + " " + middleName;
     }
 
-    public String getName() {
-        return name;
+    public int getSessions() {
+        return sessions;
     }
 
-    public String getMiddleName() {
-        return middleName;
+    public void setSessions(int sessions) {
+        this.sessions = sessions;
     }
+
 }
