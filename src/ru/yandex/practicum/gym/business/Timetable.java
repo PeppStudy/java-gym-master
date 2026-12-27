@@ -32,16 +32,12 @@ public class Timetable {
                 // и в существующее время
                 if (dayTimetable.containsKey(time)) {
                     dayTimetable.get(time).add(trainingSession);
-                }
-                // или создаем новое время
-                else {
+                } else {   // или создаем новое время
                     List<TrainingSession> sessions = new ArrayList<>();
                     sessions.add(trainingSession);
                     dayTimetable.put(time, sessions);
                 }
-            }
-            // и новый день, сразу используя компаратор для выравнивания по времени
-            else {
+            } else {  // и новый день, сразу используя компаратор для выравнивания по времени
                 List<TrainingSession> sessions = new ArrayList<>();
                 sessions.add(trainingSession);
                 Map<TimeOfDay, List<TrainingSession>> dayTimetable = new TreeMap<>(new TimeOfDayComparator());
