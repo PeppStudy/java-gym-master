@@ -42,7 +42,7 @@ public class TimeOfDay implements Comparable<TimeOfDay> {
 
     @Override
     public String toString() {
-        if (minutes >=0 && minutes <= 9) {
+        if (minutes >= 0 && minutes <= 9) {
             return hours + ":" + minutes + "0";
         } else {
             return hours + ":" + minutes;

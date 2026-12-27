@@ -25,8 +25,7 @@ public class StaffInformation {
         if (!timetable.containsKey(day) || !timetable.get(day).containsKey(time)) { // если день в расписании вообще не
             // заполнен или такого времени еще нет, то и тренер свободен
             return true;
-        }
-        else {
+        } else {
             List<TrainingSession> sessions = timetable.get(day).get(time);
             Coach thisCoach = trainingSession.getCoach();
 
@@ -48,8 +47,7 @@ public class StaffInformation {
         if (!timetable.containsKey(day) || !timetable.get(day).containsKey(time)) { // если день в расписании вообще не
             // заполнен или такого времени еще нет, то группа не занимается
             return true;
-        }
-        else {
+        } else {
             List<TrainingSession> sessions = timetable.get(day).get(time);
             for (TrainingSession session : sessions) {
                 if (trainingSession.equals(session)) {
