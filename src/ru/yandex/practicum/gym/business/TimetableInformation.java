@@ -19,8 +19,7 @@ public class TimetableInformation {
     public int returnTrainingSessionsForDay(DayOfWeek dayOfWeek) {
         if (timetable == null || !timetable.containsKey(dayOfWeek)) {
             return 1;
-        }
-        else {
+        } else {
             trainingSessionsForDay = timetable.get(dayOfWeek);
             return 0;
         }
@@ -41,8 +40,7 @@ public class TimetableInformation {
         Map<TimeOfDay, List<TrainingSession>> daySessions = getTrainingSessionsForDay(dayOfWeek);
         if (timetable == null || daySessions == null || !daySessions.containsKey(timeOfDay)) {
             return 1;
-        }
-        else {
+        } else {
             trainingSessionsForDayAndTime = daySessions.get(timeOfDay);
             return 0;
         }
